@@ -1,0 +1,23 @@
+# Local environment and caches
+.venv/
+.cache/
+__pycache__/
+.ipynb_checkpoints/
+
+# Data: download it from the sources in data/README.md
+data/*
+!data/README.md
+
+# Report files: added when the report is finished
+dashboards/
+
+# Private working files
+archive/
+course_materials/
+research_notes/
+rubrics/
+reports/
+DUET_HANDOFF.md
+
+# Temporary Office files
+~$*
